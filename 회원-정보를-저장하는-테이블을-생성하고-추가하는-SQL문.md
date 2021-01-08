@@ -1,3 +1,5 @@
+ORACLE
+```
 --회원 테이블 생성
 create table t_member(
     id varchar2(10) primary key,
@@ -14,3 +16,16 @@ insert into t_member values('kim', '1212', '김유신', 'kim@jweb.com', sysdate)
 commit;
 
 select * from t_member;
+```
+
+MySQL
+```
+CREATE TABLE `t_member` (
+  `id` varchar(10) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL COMMENT '아이디',
+  `pwd` varchar(10) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT NULL COMMENT '비밀번호',
+  `name` varchar(50) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT NULL COMMENT '이름',
+  `email` varchar(50) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT NULL COMMENT '이메일',
+  `joinDate` timestamp NULL DEFAULT CURRENT_TIMESTAMP COMMENT '가입일자',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
+```
